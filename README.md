@@ -4,3 +4,4 @@ Experienced QA professional, now building test automation with Playwright + Type
 
 ## Featured projects
 - ttacart-playwright-framework — UI test automation framework - https://github.com/jayukanna/ttacart-playwright-framework
+- restful-booker-api-tests - API test - Creation, Update, Delete and Get - https://github.com/jayukanna/restful-booker-api-tests
